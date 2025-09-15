@@ -1,0 +1,7 @@
+print("Logical Operator")
+print("Enter 2 new numbers")
+num3=bool(input())
+num4=bool(input())
+print(num3 and num4)
+print(num3 or num4)
+print(not num3)
